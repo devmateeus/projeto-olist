@@ -75,7 +75,7 @@ As cinco categorias com maior receita:
 - A Black Friday é o principal momento de vendas do ano: vale concentrar campanhas e estoque em novembro.
 - O volume de pedidos é alto e estável das 10h às 22h, com maior volume às 16h. Campanhas podem se concentrar nesse intervalo, e vale testar horários específicos dentro dele.
 - Onde o frete é mais caro, o ticket tende a ser maior. Uma hipótese a testar é que clientes dessas regiões reúnem mais itens por pedido ou compram produtos mais caros para diluir o frete. Dá para verificar comparando itens por pedido e categorias por região.
-- [Adicione outras recomendações baseadas nos seus dados.]
+
 
 ## Tecnologias
 
